@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ORA Tagesbar - A Taste of Italian Sunshine in Schwabing. Retro café & Aperitivo bar with 60s/70s vibes.">
+    <title>ORA Tagesbar - Italian Sunshine in Schwabing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">ORA</span>
+                <span class="logo-sub">TAGESBAR</span>
+            </a>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#reservations" class="nav-link">Reservations</a></li>
+                <li><a href="#contact" class="nav-link">Visit Us</a></li>
+            </ul>
+            <a href="#reservations" class="btn btn-primary nav-cta">Book a Table</a>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-slideshow">
+            <div class="hero-slide active">
+                <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1920')"></div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1920')"></div>
+            </div>
+            <div class="hero-slide">
+                <div class="hero-image" style="background-image: url('https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=1920')"></div>
+            </div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span class="badge-text">Open Now</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line">ORA</span>
+                <span class="hero-line hero-line-small">Tagesbar</span>
+            </h1>
+            <p class="hero-tagline">A Taste of Italian Sunshine in Schwabing</p>
+            <p class="hero-subtitle">La Dolce Vita meets Munich charm. Retro vibes, signature spritzes, and warm terrace moments.</p>
+            <div class="hero-cta">
+                <a href="#reservations" class="btn btn-primary btn-large">Reserve a Table</a>
+                <a href="#menu" class="btn btn-secondary btn-large">Explore Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Our Story</span>
+                <h2 class="section-title">The Art of <span class="accent">Now</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-content">
+                    <p class="lead">ORA — from the Italian word for "hour," "eyes," and "now" — captures everything we believe in.</p>
+                    <p>This is your moment. Your eyes meeting the golden glow of sunset through a perfectly crafted Aperol spritz. Your here and now, wrapped in the warm embrace of 1960s Italian café culture.</p>
+                    <p>Step inside and discover retro wallpaper in sunset pinks and warm oranges, vintage rattan seating that invites lingering conversations, and lighting fixtures that cast amber shadows across terrazzo floors.</p>
+                </div>
+                <div class="about-images">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800" alt="ORA interior" loading="lazy">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Coffee at ORA" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Taste of Italy</span>
+                <h2 class="section-title">Our <span class="accent">Menu</span></h2>
+            </div>
+            <div class="menu-tabs">
+                <button class="menu-tab active" data-category="all">All</button>
+                <button class="menu-tab" data-category="food">Food</button>
+                <button class="menu-tab" data-category="drinks">Drinks</button>
+                <button class="menu-tab" data-category="spritzes">Spritzes</button>
+                <button class="menu-tab" data-category="wine">Wine</button>
+                <button class="menu-tab" data-category="coffee">Coffee</button>
+            </div>
+            <div class="menu-grid">
+                <div class="menu-item" data-category="spritzes">
+                    <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=400" alt="Aperol Spritz" loading="lazy">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Classic Aperol Spritz</h3>
+                            <span class="price">€7.90</span>
+                        </div>
+                        <p>The iconic Italian aperitif with fresh orange</p>
+                        <span class="badge vegan">V</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="spritzes">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=400" alt="Hugo Spritz" loading="lazy">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Hugo Spritz</h3>
+                            <span class="price">€7.90</span>
+                        </div>
+                        <p>Elderflower, Prosecco, fresh mint, lime</p>
+                        <span class="badge vegan">V</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="drinks">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400" alt="Negroni" loading="lazy">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Negroni</h3>
+                            <span class="price">€9.50</span>
+                        </div>
+                        <p>Gin, Campari, sweet vermouth</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1541529086526-db283c563270?w=400" alt="Cornetto" loading="lazy">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Cornetto Naturale</h3>
+                            <span class="price">€2.70</span>
+                        </div>
+                        <p>Classic Italian croissant</p>
+                        <span class="badge veg">VG</span>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=400" alt="Espresso" loading="lazy">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Espresso</h3>
+                            <span class="price">€2.20</span>
+                        </div>
+                        <p>Rich, intense, authentically Italian</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="coffee">
+                    <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400" alt="Cappuccino" loading="lazy">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Cappuccino</h3>
+                            <span class="price">€3.20</span>
+                        </div>
+                        <p>Espresso with silky steamed milk</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="wine">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=400" alt="Prosecco" loading="lazy">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Prosecco DOC</h3>
+                            <span class="price">€6.50</span>
+                        </div>
+                        <p>Crisp Italian sparkling wine</p>
+                    </div>
+                </div>
+                <div class="menu-item" data-category="food">
+                    <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400" alt="Filled Cornetto" loading="lazy">
+                    <div class="menu-item-content">
+                        <div class="menu-item-header">
+                            <h3>Cornetto Filled</h3>
+                            <span class="price">€2.90</span>
+                        </div>
+                        <p>Chocolate, pistachio, or vegan berry</p>
+                        <span class="badge veg">VG</span>
+                    </div>
+                </div>
+            </div>
+            <div class="menu-footer">
+                <a href="#" class="btn btn-outline" download>Download Full Menu (PDF)</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Moments</span>
+                <h2 class="section-title">Gallery</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item large">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800" alt="Interior" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600" alt="Terrace" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1470337458703-46ad1756a187?w=600" alt="Drinks" loading="lazy">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600" alt="Coffee" loading="lazy">
+                </div>
+                <div class="gallery-item wide">
+                    <img src="https://images.unsplash.com/photo-1559329007-40df8a9345d8?w=900" alt="Food" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservations" class="reservations">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Join Us</span>
+                <h2 class="section-title">Reserve Your <span class="accent">Table</span></h2>
+            </div>
+            <form class="reservation-form" id="reservationForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Guests *</label>
+                        <select id="guests" name="guests" required>
+                            <option value="">Select</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4">4 People</option>
+                            <option value="5">5 People</option>
+                            <option value="6">6+ People</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="date">Date *</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time *</label>
+                        <select id="time" name="time" required>
+                            <option value="">Select</option>
+                            <option value="10:00">10:00</option>
+                            <option value="11:00">11:00</option>
+                            <option value="12:00">12:00</option>
+                            <option value="13:00">13:00</option>
+                            <option value="14:00">14:00</option>
+                            <option value="15:00">15:00</option>
+                            <option value="16:00">16:00</option>
+                            <option value="17:00">17:00</option>
+                            <option value="18:00">18:00</option>
+                            <option value="19:00">19:00</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="notes">Special Requests</label>
+                    <textarea id="notes" name="notes" rows="3" placeholder="Dietary requirements, seating preferences..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary btn-large btn-full">Request Reservation</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="section-header">
+                        <span class="section-tag">Visit Us</span>
+                        <h2 class="section-title">Find <span class="accent">ORA</span></h2>
+                    </div>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h3>Address</h3>
+                            <p>Friedrichstraße 30<br>80801 Munich<br>Germany</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>Hours</h3>
+                            <p>Tuesday – Sunday<br>10:00 – 20:00<br>Monday: Closed</p>
+                        </div>
+                        <div class="contact-item">
+                            <h3>Contact</h3>
+                            <p><a href="tel:+491234567890">+49 123 456 7890</a><br><a href="mailto:hello@ora-tagesbar.de">hello@ora-tagesbar.de</a></p>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2662.545832587674!2d11.5849833156489!3d48.15596497922392!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479e75f0caaaaaa%3A0xaaaaaaaaaaaaaaaa!2sFriedrichstra%C3%9Fe%2030%2C%2080801%20M%C3%BCnchen!5e0!3m2!1sen!2sde!4v1234567890" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-text">ORA</span>
+                    <span class="logo-sub">TAGESBAR</span>
+                    <p>A Taste of Italian Sunshine in Schwabing</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#gallery">Gallery</a>
+                    <a href="#reservations">Reservations</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ORA Tagesbar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
